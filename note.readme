@@ -1,0 +1,119 @@
+# Flutter Project Basics for React/Web Developers
+
+## 1. Project Setup & Navigation
+- **Create a new project:**
+  ```sh
+  flutter create my_app
+  ```
+- **Go to your project folder:**
+  ```sh
+  cd my_app
+  ```
+
+## 2. Running Your App
+- **List connected devices:**
+  ```sh
+  flutter devices
+  ```
+- **Run on a device (auto-detects if only one):**
+  ```sh
+  flutter run
+  ```
+- **Run on Chrome (web):**
+  ```sh
+  flutter run -d chrome
+  ```
+- **Run on Android device:**
+  ```sh
+  flutter run -d <device_id>
+  ```
+
+## 3. Dependency Management
+- **Fetch dependencies:**
+  ```sh
+  flutter pub get
+  ```
+- **Add a package:**
+  ```sh
+  flutter pub add <package_name>
+  ```
+
+## 4. Hot Reload & Restart
+- **Hot reload:** Press `r` in the terminal running `flutter run`
+- **Hot restart:** Press `R` in the terminal running `flutter run`
+
+## 5. Build for Release
+- **Build APK for Android:**
+  ```sh
+  flutter build apk
+  ```
+- **Build for web:**
+  ```sh
+  flutter build web
+  ```
+
+## 6. Common Files
+- `lib/main.dart`: Main entry point (like `index.js` in React)
+- `pubspec.yaml`: Project config and dependencies (like `package.json`)
+
+## 7. Useful Commands
+- **Check Flutter version:**
+  ```sh
+  flutter --version
+  ```
+- **Upgrade Flutter:**
+  ```sh
+  flutter upgrade
+  ```
+- **Analyze code for issues:**
+  ```sh
+  flutter analyze
+  ```
+- **Run tests:**
+  ```sh
+  flutter test
+  ```
+
+## 8. Widget Basics
+- Everything is a Widget (like React components)
+- `StatelessWidget`: No internal state (like a pure function component)
+- `StatefulWidget`: Has internal state (like a class component or function with hooks)
+
+## 9. UI Structure
+- Use `MaterialApp` as the root (like `<ThemeProvider>` and `<Router>`)
+- Use `Scaffold` for basic page layout (like a main `<div>` with app bar, body, etc.)
+
+---
+
+## Example Folder Structure
+
+```
+lib/
+  main.dart            // Entry point (like index.js)
+  src/                 // All your app code
+    screens/           // Pages/screens (like React pages)
+      home_screen.dart
+      login_screen.dart
+    widgets/           // Reusable widgets (like React components)
+      custom_button.dart
+      header.dart
+    models/            // Data models (like TypeScript interfaces)
+      user.dart
+    services/          // API calls, business logic
+      api_service.dart
+    utils/             // Helpers, constants
+      validators.dart
+      constants.dart
+    providers/         // State management (if using Provider, Riverpod, etc.)
+      user_provider.dart
+```
+
+- Keep `main.dart` minimal—just set up the app and routes.
+- Place all your code in `lib/src/` for clarity.
+- Group by feature (screens, widgets, models, services, etc.), similar to React’s best practices.
+
+You can expand this as your app grows (e.g., add `themes/`, `routes/`, `localization/`).
+
+---
+
+Let me know if you want more details or a cheat sheet for common widgets!
