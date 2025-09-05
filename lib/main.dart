@@ -1,7 +1,16 @@
+import 'package:firstproject/screens/home-screen-veiw.dart';
 import 'package:flutter/material.dart';
 
 void main() {
   runApp(MyApp());
+}
+
+class NavigatonApp extends StatelessWidget {
+  @override
+  NavigatonApp({super.key});
+  Widget build(BuildContext context) {
+    return MaterialApp(title: "pushPOpNavigation", home: HomeScreen());
+  }
 }
 
 class MyApp extends StatelessWidget {
@@ -170,7 +179,7 @@ class _AllWidgetsExampleState extends State<AllWidgetsExample> {
             title: Text('Option 1'),
             value: 'option1',
 
-            onChanged: ( value) {
+            onChanged: (value) {
               setState(() {
                 selectedRadio = value!;
               });
@@ -195,7 +204,6 @@ class _AllWidgetsExampleState extends State<AllWidgetsExample> {
             'IMAGE:',
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
           ),
-
 
           Container(
             child: Image.network(
@@ -245,8 +253,6 @@ class _AllWidgetsExampleState extends State<AllWidgetsExample> {
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
           ),
 
-
-
           Container(
             height: 200,
             child: ListView.builder(
@@ -289,5 +295,3 @@ class StaticHeader extends StatelessWidget {
     );
   }
 }
-
-
