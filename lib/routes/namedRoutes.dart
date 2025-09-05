@@ -15,7 +15,7 @@ class NamedNavigaton extends StatelessWidget {
       },
     );
   }
-}
+} 
 
 class HomeScreen extends StatelessWidget {
   @override
