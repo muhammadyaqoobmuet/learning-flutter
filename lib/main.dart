@@ -2,7 +2,7 @@ import 'package:firstproject/screens/home-screen-veiw.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(NavigatonApp());
 }
 
 class NavigatonApp extends StatelessWidget {
